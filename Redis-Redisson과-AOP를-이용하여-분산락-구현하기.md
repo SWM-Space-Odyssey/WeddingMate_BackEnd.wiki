@@ -261,7 +261,7 @@ public class CustomSpringELParser {
 	Assertions.assertThat(persistPortfolio.getLikeCount()).isEqualTo(numberOfThreads);  
 	System.out.println("좋아요 개수" + persistPortfolio.getLikeCount());  
 }
-
+   
 @Test  
 @DisplayName("좋아요 분산락 테스트")  
 public void test_like_distribution_lock_100명() throws InterruptedException {  
